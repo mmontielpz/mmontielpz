@@ -1,11 +1,19 @@
 <h1 align="center">Miguel López, Ph.D.</h1>
 
 <h3 align="center">
-AI Engineering · Production AI · Agentic Systems · AI Assisted Software Engineering
+AI Engineering Leader · Applied Scientist · Researcher
 </h3>
 
 <p align="center">
-Bridging AI research, production engineering, and the next generation of AI assisted software systems.
+<strong>From AI Strategy to Execution</strong>
+</p>
+
+<p align="center">
+Turning AI research and emerging technologies into production systems, products, and real-world adoption.
+</p>
+
+<p align="center">
+<strong>Research → Apply → Build → Lead</strong>
 </p>
 
 <p align="left">
@@ -16,48 +24,67 @@ Bridging AI research, production engineering, and the next generation of AI assi
 
 ## Focus
 
-### Production AI
-Designing reliable AI systems that move from experimentation into real world engineering environments.
+### AI Engineering
+Designing reliable AI systems and engineering practices that move AI from experimentation into production.
+
+### Applied AI
+Exploring emerging AI capabilities through research, experimentation, evaluation, and real-world implementation.
 
 ### Agentic Systems
-Exploring LLM based agents, tool use, retrieval, orchestration, evaluation, and multi step AI workflows.
+Building and evaluating LLM-based agents, tool use, retrieval, orchestration, and multi-step AI workflows.
 
-### AI Engineering
-Building the engineering practices behind reliable, measurable, maintainable, and cost efficient AI systems.
+### Engineering Enablement
+Developing reusable capabilities, practices, and workflows that help engineering teams adopt AI effectively.
 
 ---
 
 ## What I Work On
 
-- Production grade LLM systems and AI services
-- Agentic workflows with tool integration and structured validation
-- Retrieval driven architectures and RAG systems
-- Evaluation, reliability, monitoring, and cost optimization
-- AI assisted software engineering and coding agent workflows
-- Modular AI architectures and API based services
-- Performance optimization under real world constraints such as latency, memory, throughput, and operational reliability
+- Production AI systems and AI-enabled services
+- LLM and agentic architectures with tool integration and structured workflows
+- Retrieval-driven architectures and RAG systems
+- AI evaluation, reliability, monitoring, and cost optimization
+- AI-assisted software engineering and coding agent workflows
+- Reusable AI capabilities, platforms, and engineering patterns
+- Applied AI experimentation and technology assessment
+- Performance optimization under real-world constraints such as latency, cost, memory, throughput, and operational reliability
 
 ---
 
 ## Background
 
-Ph.D. in Computer Science with a research background in Artificial Intelligence and Computer Vision.
+I hold a Ph.D. in Computer Science with a research background in Artificial Intelligence and Computer Vision.
 
-My work has evolved from applied AI research and embedded computer vision systems toward production AI, LLM systems, agentic workflows, and AI assisted software engineering.
+My work has evolved from computer vision and applied AI research to production AI systems, agentic AI, AI-assisted software engineering, and engineering leadership.
 
-**Research → Production → Engineering Enablement**
+I approach AI from both research and engineering perspectives: understanding emerging technologies, evaluating what works, building practical systems, and developing the engineering practices required to operate them reliably.
+
+**Research → Apply → Build → Lead**
 
 ---
 
 ## Technical Areas
 
-**AI Systems:** LLMs · RAG · Agentic AI · Evaluation · Retrieval · Tool Use
+**AI Systems:** Generative AI · LLMs · RAG · Agentic AI · Evaluation · Retrieval · Tool Use
 
-**Machine Learning:** PyTorch · Computer Vision · Deep Learning · Optimization
+**Machine Learning:** PyTorch · Computer Vision · Deep Learning · Model Evaluation · Optimization
 
 **Engineering:** Python · C/C++ · APIs · FastAPI · Docker · Linux · Git · CI/CD
 
+**AI Engineering:** Architecture · Reliability · Observability · Cost Optimization · AI-Assisted Development
+
 **Cloud:** AWS · GCP
+
+---
+
+## Current Interests
+
+- Agentic AI and autonomous systems
+- AI-assisted software engineering
+- Evaluation and reliability of AI systems
+- Production AI architecture and operations
+- Applied AI research and experimentation
+- Emerging AI engineering practices
 
 ---
 
