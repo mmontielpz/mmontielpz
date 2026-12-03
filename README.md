@@ -6,9 +6,9 @@ My interests include **cognitive architectures, coding agents, efficient AI, and
 
 #### Research & open source
 
-- **[KUWAKEN / AI-SDLC Lite](https://github.com/mmontielpz/ai-sdlc-lite)** — Experimental framework for governed agentic software engineering and evidence-based evaluation. *KUWAKEN launch pending.*
-- **[KARUSU](https://github.com/mmontielpz/karusu)** — Experimental terminal workspace for coding-agent workflows and human-controlled execution.
-- **[TAKO](https://github.com/mmontielpz/tako)** — Local-first environment for scientific discovery and evidence-oriented research workflows.
+- **[KUWAKEN](https://github.com/mmontielpz/kuwaken)** — Agentic Engineering Framework for reliable, efficient, and verifiable software engineering with AI coding agents.
+- **[KARUSU](https://github.com/mmontielpz/karusu)** — Agentic Development Workspace for coding-agent workflows and human-supervised planning.
+- **[TAKO](https://github.com/mmontielpz/tako)** — Agentic Research Development Environment for evidence-grounded scientific discovery and reproducible research.
 - **[JetSeg](https://github.com/mmontielpz/jetseg)** · **[EGENet](https://github.com/mmontielpz/egenet)** — Earlier research in computer vision and neural networks.
 
 The agentic projects are under active development; their repositories document current capabilities and limitations.
