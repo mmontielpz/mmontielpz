@@ -1,94 +1,43 @@
-<h1 align="center">Miguel López, Ph.D.</h1>
+# Miguel Lopez-Montiel
 
-<h3 align="center">
-AI Engineering Leader · Applied Scientist · Researcher
-</h3>
+**AI Researcher & Engineer | PhD in Computer Science**
 
-<p align="center">
-<strong>From AI Strategy to Execution</strong>
-</p>
+I study and build intelligent systems, with interests spanning machine learning, computer vision, agentic AI, and the engineering methods needed to evaluate and reproduce their behavior. My work combines academic research with hands-on software development and applied AI engineering.
 
-<p align="center">
-Turning AI research and emerging technologies into production systems, products, and real-world adoption.
-</p>
+## Research and open source
 
-<p align="center">
-<strong>Research → Apply → Build → Lead</strong>
-</p>
+| Project | Focus |
+| --- | --- |
+| **[KUWAKEN (currently AI-SDLC Lite)](https://github.com/mmontielpz/ai-sdlc-lite)** | Experimental framework for governed coding-agent workflows, evaluation evidence, and reproducible engineering practices. |
+| **[KARUSU](https://github.com/mmontielpz/karusu)** | Experimental terminal workspace for coding agents, native CLI integration, and human-controlled execution. [Website](https://mmontielpz.github.io/karusu/). |
+| **[TAKO](https://github.com/mmontielpz/tako)** | Local-first research environment for literature discovery, bibliography verification, and portable scientific workflows. |
+| **[JetSeg](https://github.com/mmontielpz/jetseg)** | Research code for efficient, real-time semantic segmentation on resource-constrained GPU systems. [Preprint](https://arxiv.org/abs/2305.11419). |
+| **[EGENet](https://github.com/mmontielpz/egenet)** | Research repository for neural network experiments. |
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=mmontielpz&label=Profile%20views&color=0e75b6&style=flat" alt="mmontielpz" />
-</p>
+*KUWAKEN, KARUSU, and TAKO are active experimental projects. See their repositories for current capabilities and limitations.*
 
----
+## Selected research
 
-## Focus
+- **[JetSeg: Efficient Real-Time Semantic Segmentation Model for Low-Power GPU-Embedded Systems](https://arxiv.org/abs/2305.11419)** — arXiv preprint, 2023.
+- **[Evaluation Method of Deep Learning-Based Embedded Systems](https://doi.org/10.1109/ACCESS.2021.3097969)** — IEEE Access, 2021.
+- **[Evaluation of Deep Learning Algorithms for Traffic Sign Detection](https://doi.org/10.1007/978-3-030-58728-4_5)** — 2021.
 
-### AI Engineering
-Designing reliable AI systems and engineering practices that move AI from experimentation into production.
+For additional publications and research activity, see [alphaXiv](https://www.alphaxiv.org/@miguel-lopez-montiel) and [Google Scholar](https://scholar.google.com/citations?user=ejQAKasAAAAJ).
 
-### Applied AI
-Exploring emerging AI capabilities through research, experimentation, evaluation, and real-world implementation.
+## Research interests
 
-### Agentic Systems
-Building and evaluating LLM-based agents, tool use, retrieval, orchestration, and multi-step AI workflows.
+Agentic AI and coding-agent evaluation · Cognitive architectures · Efficient machine learning · Computer vision · Reproducible experimentation · AI systems engineering
 
-### Engineering Enablement
-Developing reusable capabilities, practices, and workflows that help engineering teams adopt AI effectively.
+## Engineering background
 
----
+**Languages and tools:** Python, C/C++, Rust, TypeScript, PyTorch, Linux, Git, CI/CD, Docker
 
-## What I Work On
+**Areas:** Model evaluation, software engineering, experimental research, AI systems, performance optimization
 
-- Production AI systems and AI-enabled services
-- LLM and agentic architectures with tool integration and structured workflows
-- Retrieval-driven architectures and RAG systems
-- AI evaluation, reliability, monitoring, and cost optimization
-- AI-assisted software engineering and coding agent workflows
-- Reusable AI capabilities, platforms, and engineering patterns
-- Applied AI experimentation and technology assessment
-- Performance optimization under real-world constraints such as latency, cost, memory, throughput, and operational reliability
+I currently work in AI engineering at ITJ Solutions and have a background in graduate research and university teaching.
 
----
+## Connect
 
-## Background
+[Website](https://mmontielpz.github.io/v2) · [LinkedIn](https://www.linkedin.com/in/miguel-angel-lopez-montiel/) · [alphaXiv](https://www.alphaxiv.org/@miguel-lopez-montiel) · [Hugging Face](https://huggingface.co/mmontielpz) · [ORCID](https://orcid.org/0000-0001-5367-9801)
 
-I hold a Ph.D. in Computer Science with a research background in Artificial Intelligence and Computer Vision.
-
-My work has evolved from computer vision and applied AI research to production AI systems, agentic AI, AI-assisted software engineering, and engineering leadership.
-
-I approach AI from both research and engineering perspectives: understanding emerging technologies, evaluating what works, building practical systems, and developing the engineering practices required to operate them reliably.
-
-**Research → Apply → Build → Lead**
-
----
-
-## Technical Areas
-
-**AI Systems:** Generative AI · LLMs · RAG · Agentic AI · Evaluation · Retrieval · Tool Use
-
-**Machine Learning:** PyTorch · Computer Vision · Deep Learning · Model Evaluation · Optimization
-
-**Engineering:** Python · C/C++ · APIs · FastAPI · Docker · Linux · Git · CI/CD
-
-**AI Engineering:** Architecture · Reliability · Observability · Cost Optimization · AI-Assisted Development
-
-**Cloud:** AWS · GCP
-
----
-
-## Current Interests
-
-- Agentic AI and autonomous systems
-- AI-assisted software engineering
-- Evaluation and reliability of AI systems
-- Production AI architecture and operations
-- Applied AI research and experimentation
-- Emerging AI engineering practices
-
----
-
-## Contact
-
-**LinkedIn:** https://www.linkedin.com/in/miguel-angel-lopez-montiel/  
 **Email:** mmontielpz@gmail.com
