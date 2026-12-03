@@ -16,7 +16,7 @@ The agentic projects are under active development; their repositories document c
 #### Links
 
 - [Research & publications (alphaXiv)](https://www.alphaxiv.org/@miguel-lopez-montiel)
-- [Personal website](https://mmontielpz.github.io/v2)
+- [Personal website](https://mmontielpz.github.io)
 - [Hugging Face](https://huggingface.co/mmontielpz)
 - [X / Twitter](https://x.com/mmontielpz)
 - [LinkedIn](https://www.linkedin.com/in/miguel-angel-lopez-montiel/)
