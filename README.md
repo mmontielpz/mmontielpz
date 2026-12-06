@@ -4,9 +4,9 @@
 
 ### Machine Learning Engineer · AI Researcher · Agentic Systems Engineer
 
-**Building efficient AI systems, verifiable agentic engineering tools, and reproducible scientific software.**
+I build AI systems and open-source tools for engineers and researchers.
 
-Tijuana, Mexico · Open-source engineering and applied AI research
+Based in Tijuana, Mexico
 
 [Website](https://mmontielpz.github.io/) · [LinkedIn](https://www.linkedin.com/in/miguel-angel-lopez-montiel/) · [Research](https://www.alphaxiv.org/@miguel-lopez-montiel) · [Hugging Face](https://huggingface.co/mmontielpz)
 
@@ -16,13 +16,11 @@ Tijuana, Mexico · Open-source engineering and applied AI research
 
 ## About
 
-I'm an AI researcher and hands-on engineer with a Ph.D. in Computer Science. My work connects **machine learning, computer vision, agentic systems, and software engineering**—from research experiments to developer tools.
+I'm an AI researcher and engineer with a Ph.D. in Computer Science. My research has focused on efficient neural networks and computer vision for embedded GPUs. More recently, I've been working on AI agents and the tools engineers and scientists use in their daily work.
 
-I am particularly interested in **efficient AI, reproducibility, cognitive architectures, and trustworthy AI-assisted engineering**. I build open-source projects that make experimental work easier to inspect, verify, and extend.
+I'm interested in how AI systems can learn, adapt, and become more useful while remaining reliable and efficient.
 
-> **Research with rigor. Engineer with evidence. Build for others.**
-
-## Open-Source Engineering
+## Selected Projects
 
 | Project | What it does | Status & focus |
 | --- | --- | --- |
@@ -31,37 +29,28 @@ I am particularly interested in **efficient AI, reproducibility, cognitive archi
 | **[JetSeg](https://github.com/mmontielpz/jetseg)** | Research implementation of efficient real-time semantic segmentation for embedded GPUs. | Historical research / [arXiv preprint](https://arxiv.org/abs/2305.11419) · PyTorch, Computer Vision, Edge AI |
 | **[EGENet](https://github.com/mmontielpz/egenet)** | Efficient neural network for real-time traffic-sign classification on embedded GPUs. | [Peer-reviewed publication](https://doi.org/10.1007/s42979-025-04634-6) · PyTorch, Edge AI, neural network design |
 
-**Start here:** [KUWAKEN documentation](https://mmontielpz.github.io/kuwaken/) · [TAKO documentation](https://mmontielpz.github.io/tako/) · [JetSeg paper](https://arxiv.org/abs/2305.11419) · [EGENet article](https://doi.org/10.1007/s42979-025-04634-6)
+Project resources: [KUWAKEN documentation](https://mmontielpz.github.io/kuwaken/) · [TAKO documentation](https://mmontielpz.github.io/tako/) · [JetSeg paper](https://arxiv.org/abs/2305.11419) · [EGENet article](https://doi.org/10.1007/s42979-025-04634-6)
 
-> The agentic projects are works in progress. Their repositories describe demonstrated capabilities, experimental features, and current limitations.
+KUWAKEN and TAKO are still in early development. See their repositories for current capabilities and limitations.
 
 ## Research Interests
 
-- **Efficient Machine Learning & Computer Vision:** resource-aware neural networks, semantic segmentation, classification, and edge inference.
-- **Agentic Software Engineering:** controlled autonomy, reproducible execution, independent verification, and human accountability.
-- **Cognitive Architectures:** adaptive agents, learning, and evolutionary approaches to artificial intelligence.
-- **Open Science:** transparent experiments, traceable evidence, and reusable research tooling.
+- Efficient neural networks and computer vision on resource-constrained hardware.
+- AI agents and their role in software engineering.
+- Cognitive architectures, adaptive agents, and evolutionary approaches to learning.
+- Reproducible research and open science.
 
-**Publications and research identity:** [alphaXiv](https://www.alphaxiv.org/@miguel-lopez-montiel) · [ORCID](https://orcid.org/0000-0001-5367-9801)
+Publications and research profiles: [alphaXiv](https://www.alphaxiv.org/@miguel-lopez-montiel) · [ORCID](https://orcid.org/0000-0001-5367-9801)
 
-## Engineering Approach
+## How I Work
 
-- **Evidence over claims.** Separate demonstrated results from prototypes and future plans.
-- **Simple interfaces, rigorous internals.** Prefer focused tools, explicit contracts, and maintainable designs.
-- **Human accountability in agentic systems.** AI-generated changes require bounded scope and independent verification.
-- **Efficiency matters.** Measure performance and resource constraints instead of optimizing only for model size.
-- **Reproducibility by design.** Document environments, tests, limitations, and research provenance.
+I prefer simple tools that solve a well-defined problem. When working with AI agents, I define the scope of a task before execution and verify the results before accepting changes.
+
+In machine learning, I care about how models perform on the hardware they are intended to run on, not just their accuracy. I try to document experimental conditions and limitations so others can understand and build on my work.
 
 ## Collaboration
 
-I welcome technical discussion and contributions related to **machine learning, agentic engineering, scientific software, and open-source developer tools**. For a specific project, please use its issues or pull requests and consult its contribution guidance.
+I'm interested in collaborating with researchers and engineers working on machine learning, AI agents, and scientific software. If you're using one of my projects or have ideas for improving it, feel free to open an issue or a pull request.
 
 **Connect:** [Website](https://mmontielpz.github.io/) · [LinkedIn](https://www.linkedin.com/in/miguel-angel-lopez-montiel/) · [Hugging Face](https://huggingface.co/mmontielpz) · [X](https://x.com/mmontielpz)
 
----
-
-<div align="center">
-
-*Building AI systems that are useful, verifiable, and open to improvement.*
-
-</div>
