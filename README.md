@@ -8,7 +8,7 @@ I build AI systems and open-source tools for engineers and researchers.
 
 Based in Tijuana, Mexico
 
-[Website](https://mmontielpz.github.io/) · [LinkedIn](https://www.linkedin.com/in/miguel-angel-lopez-montiel/) · [Research](https://www.alphaxiv.org/@miguel-lopez-montiel) · [Hugging Face](https://huggingface.co/mmontielpz)
+[Website](https://miguelmontiel.com/) · [LinkedIn](https://www.linkedin.com/in/miguel-angel-lopez-montiel/) · [Research](https://www.alphaxiv.org/@miguel-lopez-montiel) · [Hugging Face](https://huggingface.co/mmontielpz)
 
 </div>
 
@@ -29,7 +29,7 @@ I'm interested in how AI systems can learn, adapt, and become more useful while 
 | **[JetSeg](https://github.com/mmontielpz/jetseg)** | Research implementation of efficient real-time semantic segmentation for embedded GPUs. | Historical research / [arXiv preprint](https://arxiv.org/abs/2305.11419) · PyTorch, Computer Vision, Edge AI |
 | **[EGENet](https://github.com/mmontielpz/egenet)** | Efficient neural network for real-time traffic-sign classification on embedded GPUs. | [Peer-reviewed publication](https://doi.org/10.1007/s42979-025-04634-6) · PyTorch, Edge AI, neural network design |
 
-Project resources: [KUWAKEN documentation](https://mmontielpz.github.io/kuwaken/) · [TAKO documentation](https://mmontielpz.github.io/tako/) · [JetSeg paper](https://arxiv.org/abs/2305.11419) · [EGENet article](https://doi.org/10.1007/s42979-025-04634-6)
+Project resources: [KUWAKEN documentation](https://miguelmontiel.com/kuwaken/) · [TAKO documentation](https://miguelmontiel.com/tako/) · [JetSeg paper](https://arxiv.org/abs/2305.11419) · [EGENet article](https://doi.org/10.1007/s42979-025-04634-6)
 
 KUWAKEN and TAKO are still in early development. See their repositories for current capabilities and limitations.
 
@@ -52,5 +52,5 @@ In machine learning, I care about how models perform on the hardware they are in
 
 I'm interested in collaborating with researchers and engineers working on machine learning, AI agents, and scientific software. If you're using one of my projects or have ideas for improving it, feel free to open an issue or a pull request.
 
-**Connect:** [Website](https://mmontielpz.github.io/) · [LinkedIn](https://www.linkedin.com/in/miguel-angel-lopez-montiel/) · [Hugging Face](https://huggingface.co/mmontielpz) · [X](https://x.com/mmontielpz)
+**Connect:** [Website](https://miguelmontiel.com/) · [LinkedIn](https://www.linkedin.com/in/miguel-angel-lopez-montiel/) · [Hugging Face](https://huggingface.co/mmontielpz) · [X](https://x.com/mmontielpz)
 
